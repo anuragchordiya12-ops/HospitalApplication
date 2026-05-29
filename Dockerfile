@@ -1,5 +1,4 @@
-# The app serves static files from ../public relative to backend/app.js,
-# so we keep the repo layout intact: /app/backend + /app/public.
+
 FROM node:18-alpine
 
 WORKDIR /app
